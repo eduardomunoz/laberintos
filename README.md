@@ -2,7 +2,7 @@
 
 # Laberintos Arcanos
 
-**Un juego gratis en español donde las matemáticas son tu magia.** Explora laberintos, abre cofres y vence jefes resolviendo sumas, restas, tablas, divisiones y más. Para niños de primaria en adelante.
+**Un juego gratis en español donde las matemáticas son tu magia.** Explora laberintos, abre cofres y vence jefes resolviendo sumas, restas, tablas, divisiones y más. Con cinco dificultades, de Fácil a Legendario.
 
 ### [▶ Jugar ahora en el navegador](https://eduardomunoz.github.io/laberintos/jugar/)
 
@@ -20,10 +20,10 @@ Sin anuncios, sin compras, sin registro y sin recopilar datos. [Política de pri
 ## Qué incluye
 
 - 20 laberintos en 4 mundos, cada uno con su jefe y su música.
-- Retos desde 1° de primaria hasta preparatoria.
+- Cinco dificultades: de sumas hasta 20 a ecuaciones de dos pasos.
 - Escuela del Búho: explicaciones con dibujos, pistas y repaso de errores.
 - Ropa, alas y mascotas que se ganan jugando, y 53 logros.
-- Varios perfiles y estadísticas por operación para mamás, papás y maestros.
+- Varios perfiles y estadísticas por operación.
 
 ## Cómo instalarlo
 
