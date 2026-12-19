@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laberintos Arcanos: juego gratis de matemáticas para niños</title>
+<meta name="description" content="Explora laberintos, abre cofres y vence jefes resolviendo sumas, restas, tablas y más. Gratis, en español, sin anuncios, sin compras y sin recopilar datos.">
+<link rel="canonical" href="https://eduardomunoz.github.io/laberintos/">
+<link rel="icon" href="img/icono.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="Laberintos Arcanos: las matemáticas son tu magia">
+<meta property="og:description" content="Juego gratis de laberintos, jefes y matemáticas. Sin anuncios ni compras. Juega en tu navegador.">
+<meta property="og:url" content="https://eduardomunoz.github.io/laberintos/">
+<meta property="og:image" content="https://eduardomunoz.github.io/laberintos/img/compartir.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"VideoGame","name":"Laberintos Arcanos","url":"https://eduardomunoz.github.io/laberintos/","image":"https://eduardomunoz.github.io/laberintos/img/compartir.jpg","inLanguage":"es","genre":["Educativo","Aventura"],"gamePlatform":["Navegador web","Windows","Android"],"applicationCategory":"Game","operatingSystem":"Windows, Android, Web","offers":{"@type":"Offer","price":"0","priceCurrency":"MXN"},"author":{"@type":"Person","name":"Eduardo Muñoz"}}
+</script>
+<style>
+:root{--noche:#1b1437;--tarjeta:#2b2158;--borde:#6d58c9;--oro:#ffd666;--suave:#c9c3f2;--bien:#2c9d54;--naranja:#ee9414}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--noche);color:#f3f1ff;font:18px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+a{color:var(--oro)}
+:focus-visible{outline:3px solid var(--oro);outline-offset:3px}
+.ancho{max-width:1120px;margin:0 auto;padding:0 20px}
+.portada{position:relative;background:url(img/portada.jpg) center 35%/cover;text-align:center}
+.portada::before{content:"";position:absolute;inset:0;background:linear-gradient(#1b1437cc,#1b143780 55%,#1b1437)}
+.portada .ancho{position:relative;padding-top:90px;padding-bottom:90px}
+h1{margin:0}
+h1 img{width:min(760px,92%);height:auto}
+.lema{font-size:clamp(22px,3.4vw,34px);line-height:1.25;font-weight:700;margin:20px auto 10px;max-width:22em;text-wrap:balance}
+.portada p{max-width:36em;margin:0 auto;text-shadow:0 2px 6px #120c28}
+.portada .lema{margin:26px auto 12px;max-width:22em}
+.botones{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;margin:34px 0 18px}
+.boton{display:inline-block;padding:15px 26px;border-radius:14px;background:#6b4fe0;color:#fff;text-decoration:none;font-weight:700;box-shadow:0 5px 0 #452fa3}
+.boton:hover{filter:brightness(1.1)}
+.boton:active{transform:translateY(3px);box-shadow:0 2px 0 #452fa3}
+.boton.jugar{background:#d97f08;box-shadow:0 5px 0 #8f5203;font-size:24px;padding:17px 38px}
+.nota{font-size:16px;color:var(--suave)}
+section{padding:46px 0}
+h2{font-size:clamp(26px,3.4vw,34px);line-height:1.2;color:var(--oro);margin:0 0 14px;text-wrap:balance}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+.dos+.dos{margin-top:48px}
+.dos.gira>:first-child{order:2}
+.dos h3{font-size:24px;margin:0 0 8px}
+.dos p{margin:0}
+img{max-width:100%}
+.foto{display:block;width:100%;height:auto;border-radius:14px;border:2px solid var(--borde)}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:12px 10px;border-bottom:1px solid #4a3d8c;vertical-align:top}
+th{white-space:nowrap}
+.papas{background:var(--tarjeta)}
+.papas ul{columns:2;column-gap:40px;padding-left:22px;margin:0}
+.papas li{margin-bottom:10px;break-inside:avoid}
+.descargas{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.descargas>div{background:var(--tarjeta);border:2px solid var(--borde);border-radius:14px;padding:22px;display:flex;flex-direction:column}
+.descargas h3{margin:0 0 6px;font-size:22px}
+.descargas p{margin:0 0 20px;flex:1}
+.descargas .boton{text-align:center}
+details{border-bottom:1px solid #4a3d8c;padding:14px 0}
+summary{cursor:pointer;font-weight:700}
+details p{margin:8px 0 0}
+footer{padding:30px 0 50px;color:var(--suave);font-size:16px}
+@media(max-width:760px){.dos,.descargas{grid-template-columns:1fr}.dos.gira>:first-child{order:0}.papas ul{columns:1}th{white-space:normal}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="portada"><div class="ancho">
+<h1><img src="img/titulo.png" alt="Laberintos Arcanos"></h1>
+<p class="lema">En estos laberintos, las matemáticas son tu magia</p>
+<p>Un juego gratis en español para niños de primaria en adelante. Cada puerta, cofre y monstruo se vence resolviendo un reto.</p>
+<div class="botones"><a class="boton jugar" href="jugar/">Jugar ahora</a><a class="boton" href="#descargar">Descargar</a></div>
+<p class="nota">Sin anuncios, sin compras y sin registro.</p>
+</div></header>
+
+<main>
+<section><div class="ancho">
+<div class="dos"><img class="foto" src="img/laberinto.jpg" width="1600" height="900" alt="El mago frente a un goblin en el laberinto del castillo"><div><h3>Explora 20 laberintos</h3><p>Busca llaves, abre puertas y junta monedas en cuatro mundos: bosque, castillo, cielo e inframundo.</p></div></div>
+<div class="dos gira"><img class="foto" src="img/furia.jpg" width="1600" height="900" loading="lazy" alt="Duelo contra el Dragón Rojo con la operación 9 por 4"><div><h3>Vence a cuatro jefes</h3><p>Cada respuesta correcta es un ataque. Junta aciertos seguidos para ganar un escudo, y cuidado cuando el jefe se enfurece.</p></div></div>
+<div class="dos"><img class="foto" src="img/mago.jpg" width="1600" height="900" loading="lazy" alt="Pantalla para vestir al mago y elegir mascota"><div><h3>Crea tu mago o maga</h3><p>Gana sombreros, capas, alas y mascotas que te siguen. Todo se consigue jugando, nunca con dinero.</p></div></div>
+<div class="dos gira"><img class="foto" src="img/pista.jpg" width="1600" height="900" loading="lazy" alt="Práctica de 3 por 2 con un dibujo de tres filas de dos puntos"><div><h3>Practica con el Búho Sabio</h3><p>La escuela explica cada tema con dibujos, da pistas y repasa justo las operaciones que más cuestan.</p></div></div>
+</div></section>
+
+<section class="papas"><div class="ancho">
+<h2>Para mamás, papás y maestros</h2>
+<ul>
+<li>No tiene anuncios, compras, chat ni enlaces a redes sociales.</li>
+<li>No pide nombre real, correo ni registro.</li>
+<li>El avance se guarda solo en el aparato donde se juega.</li>
+<li>Permite varios perfiles, para hermanos o alumnos.</li>
+<li>Muestra estadísticas por operación, para saber qué reforzar.</li>
+<li>Funciona sin internet en Windows y Android.</li>
+</ul>
+</div></section>
+
+<section><div class="ancho">
+<h2>Retos para cada grado</h2>
+<table>
+<tr><th scope="row">1° y 2° de primaria</th><td>Sumas y restas hasta 20</td></tr>
+<tr><th scope="row">3° y 4° de primaria</th><td>Sumas y restas hasta 100, tablas del 2 al 10 y divisiones exactas</td></tr>
+<tr><th scope="row">5° y 6° de primaria</th><td>Números hasta 1000, multiplicaciones y divisiones más grandes</td></tr>
+<tr><th scope="row">Secundaria y preparatoria</th><td>Números negativos, potencias, raíces, jerarquía de operaciones y ecuaciones</td></tr>
+</table>
+</div></section>
+
+<section id="descargar"><div class="ancho">
+<h2>Elige dónde jugar</h2>
+<div class="descargas">
+<div><h3>Navegador</h3><p>Sin instalar nada. La primera vez descarga unos 50 MB. Va mejor en computadora con Chrome, Edge o Firefox.</p><a class="boton" href="jugar/">Jugar</a></div>
+<div><h3>Windows</h3><p>Descomprime el ZIP y abre el juego. Windows puede mostrar un aviso porque el programa aún no tiene certificado de editor.</p><a class="boton" href="https://github.com/eduardomunoz/laberintos/releases/latest/download/LaberintosArcanos-Windows.zip">Descargar ZIP</a></div>
+<div><h3>Android</h3><p>Para celulares y tabletas de 64 bits con Android 7 o más nuevo. Tu teléfono pedirá permiso para instalarlo.</p><a class="boton" href="https://github.com/eduardomunoz/laberintos/releases/latest/download/LaberintosArcanos-Android.apk">Descargar APK</a></div>
+</div>
+</div></section>
+
+<section><div class="ancho">
+<h2>Preguntas frecuentes</h2>
+<details><summary>¿De verdad es gratis?</summary><p>Sí. Todo el juego es gratis y no tiene compras ni anuncios.</p></details>
+<details><summary>¿Puedo pasar mi partida a otro aparato?</summary><p>Todavía no. La partida se queda donde empezaste. En el navegador se borra si borras los datos del sitio o juegas en una ventana privada.</p></details>
+<details><summary>¿Funciona en iPhone?</summary><p>No hay app para iPhone. Puedes intentar con la versión de navegador, pero no está probada ahí.</p></details>
+<details><summary>Encontré un error, ¿dónde aviso?</summary><p>Un adulto puede escribirlo en la <a href="https://github.com/eduardomunoz/laberintos/issues">página de reportes</a>. Es pública: no incluyas datos personales ni de menores.</p></details>
+</div></section>
+</main>
+<footer><div class="ancho">© 2026 Eduardo Muñoz. Hecho en México con Godot Engine y ayuda de inteligencia artificial. <a href="privacidad.html">Privacidad</a></div></footer>
+</body>
+</html>
