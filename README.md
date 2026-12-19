@@ -41,6 +41,10 @@ Cada versión incluye el archivo `SHA256SUMS.txt` para comprobar las descargas.
 | Usar o abrir | E o espacio | Botón «¡Usar!» |
 | Responder | 1 a 4, o clic | Tocar la respuesta |
 
+## Buscamos testers
+
+Si eres una persona adulta con Android, ayúdanos a llegar a Google Play: [únete al grupo de testers](https://groups.google.com/g/laberintos-arcanos-testers). Ahí avisaremos cuando la prueba esté lista.
+
 ## Errores e ideas
 
 Un adulto puede contarlos en [Issues](https://github.com/eduardomunoz/laberintos/issues). Es público: no incluyas datos personales ni de menores.
