@@ -17,6 +17,8 @@ Sin anuncios, sin compras, sin registro y sin recopilar datos. [Política de pri
 | ![Laberinto del castillo](img/laberinto.jpg) | ![Duelo contra el Dragón Rojo](img/furia.jpg) |
 | ![Vestidor del mago](img/mago.jpg) | ![Escuela del Búho Sabio](img/escuela.jpg) |
 
+También en [itch.io](https://edmu98.itch.io/laberintos-arcanos).
+
 ## Qué incluye
 
 - 20 laberintos en 4 mundos, cada uno con su jefe y su música.
@@ -43,7 +45,7 @@ Cada versión incluye el archivo `SHA256SUMS.txt` para comprobar las descargas.
 
 ## Buscamos testers
 
-Si eres una persona adulta con Android, ayúdanos a llegar a Google Play: [únete al grupo de testers](https://groups.google.com/g/laberintos-arcanos-testers). Ahí avisaremos cuando la prueba esté lista.
+Si eres una persona adulta con Android, ayúdanos a llegar a Google Play: [sigue los tres pasos en la página](https://eduardomunoz.github.io/laberintos/#testers). La prueba ya está abierta.
 
 ## Errores e ideas
 

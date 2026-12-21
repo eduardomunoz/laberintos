@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Laberintos Arcanos: juego gratis de laberintos y matemáticas</title>
-<meta name="description" content="Explora laberintos, abre cofres y vence jefes resolviendo sumas, restas, tablas y más. Gratis, en español, sin anuncios, sin compras y sin recopilar datos.">
+<title>Laberintos Arcanos: juego de matemáticas gratis en español</title>
+<meta name="description" content="Juego de matemáticas gratis para PC, Android y navegador. Explora 20 laberintos y vence jefes con sumas, tablas, divisiones y ecuaciones. Sin anuncios ni registro.">
 <link rel="canonical" href="https://eduardomunoz.github.io/laberintos/">
 <meta name="google-site-verification" content="U4tRwa6WAKo87-WwIx_jh_YuP3cA8M1Qx9HtOaT1Qlo">
 <link rel="icon" href="img/icono.png">
@@ -14,9 +14,12 @@
 <meta property="og:description" content="Juego gratis de laberintos, jefes y matemáticas. Sin anuncios ni compras. Juega en tu navegador.">
 <meta property="og:url" content="https://eduardomunoz.github.io/laberintos/">
 <meta property="og:image" content="https://eduardomunoz.github.io/laberintos/img/compartir.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Un mago frente a un dragón rojo en Laberintos Arcanos">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"VideoGame","name":"Laberintos Arcanos","url":"https://eduardomunoz.github.io/laberintos/","image":"https://eduardomunoz.github.io/laberintos/img/compartir.jpg","inLanguage":"es","genre":["Educativo","Aventura"],"gamePlatform":["Navegador web","Windows","Android"],"applicationCategory":"Game","operatingSystem":"Windows, Android, Web","offers":{"@type":"Offer","price":"0","priceCurrency":"MXN"},"author":{"@type":"Person","name":"Eduardo Muñoz"}}
+{"@context": "https://schema.org", "@graph": [{"@type": ["VideoGame", "SoftwareApplication"], "@id": "https://eduardomunoz.github.io/laberintos/#juego", "name": "Laberintos Arcanos", "url": "https://eduardomunoz.github.io/laberintos/", "description": "Juego gratis en español para practicar matemáticas explorando laberintos y venciendo jefes.", "image": "https://eduardomunoz.github.io/laberintos/img/compartir.jpg", "screenshot": ["https://eduardomunoz.github.io/laberintos/img/laberinto.jpg", "https://eduardomunoz.github.io/laberintos/img/furia.jpg", "https://eduardomunoz.github.io/laberintos/img/mago.jpg", "https://eduardomunoz.github.io/laberintos/img/pista.jpg"], "inLanguage": "es", "genre": ["Educativo", "Aventura"], "gamePlatform": ["Navegador web", "Windows", "Android"], "applicationCategory": "GameApplication", "operatingSystem": "Windows, Android, Web", "softwareVersion": "0.16", "playMode": "SinglePlayer", "isAccessibleForFree": true, "downloadUrl": "https://github.com/eduardomunoz/laberintos/releases/latest", "sameAs": ["https://edmu98.itch.io/laberintos-arcanos", "https://github.com/eduardomunoz/laberintos"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "MXN"}, "author": {"@type": "Person", "name": "Eduardo Muñoz"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Qué matemáticas se practican?", "acceptedAnswer": {"@type": "Answer", "text": "Sumas, restas, tablas de multiplicar, divisiones, números negativos, potencias, raíces, jerarquía de operaciones y ecuaciones. Depende de la dificultad que elijas."}}, {"@type": "Question", "name": "¿Se puede jugar sin internet?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, en Windows y Android. La versión de navegador necesita internet para cargar."}}, {"@type": "Question", "name": "¿Hay que instalar algo?", "acceptedAnswer": {"@type": "Answer", "text": "No. Puedes jugar en el navegador de tu computadora. También hay descargas para Windows y Android."}}, {"@type": "Question", "name": "¿De verdad es gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Todo el juego es gratis y no tiene compras ni anuncios."}}, {"@type": "Question", "name": "¿Puedo pasar mi partida a otro aparato?", "acceptedAnswer": {"@type": "Answer", "text": "Todavía no. La partida se queda donde empezaste. En el navegador se borra si borras los datos del sitio o juegas en una ventana privada."}}, {"@type": "Question", "name": "¿Funciona en iPhone?", "acceptedAnswer": {"@type": "Answer", "text": "No hay app para iPhone. Puedes intentar con la versión de navegador, pero no está probada ahí."}}, {"@type": "Question", "name": "Encontré un error, ¿dónde aviso?", "acceptedAnswer": {"@type": "Answer", "text": "Un adulto puede escribirlo en la página de reportes. Es pública: no incluyas datos personales ni de menores."}}]}]}
 </script>
 <style>
 :root{--noche:#1b1437;--tarjeta:#2b2158;--borde:#6d58c9;--oro:#ffd666;--suave:#c9c3f2;--bien:#2c9d54;--naranja:#ee9414}
@@ -41,6 +44,8 @@ h1 img{width:min(760px,92%);height:auto}
 .boton.jugar{background:#d97f08;box-shadow:0 5px 0 #8f5203;font-size:24px;padding:17px 38px}
 .nota{font-size:16px;color:var(--suave)}
 section{padding:46px 0}
+.que{padding-bottom:0}
+.que p{max-width:44em;margin:0 0 12px}
 h2{font-size:clamp(26px,3.4vw,34px);line-height:1.2;color:var(--oro);margin:0 0 14px;text-wrap:balance}
 .dos{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
 .dos+.dos{margin-top:48px}
@@ -80,6 +85,12 @@ footer{padding:30px 0 50px;color:var(--suave);font-size:16px}
 </div></header>
 
 <main>
+<section class="que"><div class="ancho">
+<h2>¿Qué es Laberintos Arcanos?</h2>
+<p>Laberintos Arcanos es un juego de aventura y matemáticas, gratis y en español. Exploras 20 laberintos en cuatro mundos y abres puertas, cofres y combates resolviendo operaciones: desde sumas hasta 20 hasta ecuaciones de dos pasos. Se juega en el navegador, en Windows y en Android.</p>
+<p id="contador" class="nota" hidden></p>
+</div></section>
+
 <section><div class="ancho">
 <div class="dos"><img class="foto" src="img/laberinto.jpg" width="1600" height="900" alt="El mago frente a un goblin en el laberinto del castillo"><div><h3>Explora 20 laberintos</h3><p>Busca llaves, abre puertas y junta monedas en cuatro mundos: bosque, castillo, cielo e inframundo.</p></div></div>
 <div class="dos gira"><img class="foto" src="img/furia.jpg" width="1600" height="900" loading="lazy" alt="Duelo contra el Dragón Rojo con la operación 9 por 4"><div><h3>Vence a cuatro jefes</h3><p>Cada respuesta correcta es un ataque. Junta aciertos seguidos para ganar un escudo, y cuidado cuando el jefe se enfurece.</p></div></div>
@@ -117,6 +128,7 @@ footer{padding:30px 0 50px;color:var(--suave);font-size:16px}
 <div><h3>Windows</h3><p>Descomprime el ZIP y abre el juego. Windows puede mostrar un aviso porque el programa aún no tiene certificado de editor.</p><a class="boton" href="https://github.com/eduardomunoz/laberintos/releases/latest/download/LaberintosArcanos-Windows.zip">Descargar ZIP</a></div>
 <div><h3>Android</h3><p>Para celulares y tabletas de 64 bits con Android 7 o más nuevo. Tu teléfono pedirá permiso para instalarlo.</p><a class="boton" href="https://github.com/eduardomunoz/laberintos/releases/latest/download/LaberintosArcanos-Android.apk">Descargar APK</a></div>
 </div>
+<p class="nota">También está en <a href="https://edmu98.itch.io/laberintos-arcanos">itch.io</a>, para jugarlo ahí mismo o descargarlo.</p>
 </div></section>
 
 <section class="papas" id="testers"><div class="ancho">
@@ -132,7 +144,18 @@ footer{padding:30px 0 50px;color:var(--suave);font-size:16px}
 </div></section>
 
 <section><div class="ancho">
+<h2>Guías para practicar</h2>
+<ul>
+<li><a href="tablas-de-multiplicar/">Tablas de multiplicar del 2 al 12, con trucos para recordarlas</a></li>
+<li><a href="jerarquia-de-operaciones/">Jerarquía de operaciones: qué se resuelve primero, con ejercicios</a></li>
+</ul>
+</div></section>
+
+<section><div class="ancho">
 <h2>Preguntas frecuentes</h2>
+<details><summary>¿Qué matemáticas se practican?</summary><p>Sumas, restas, tablas de multiplicar, divisiones, números negativos, potencias, raíces, jerarquía de operaciones y ecuaciones. Depende de la dificultad que elijas.</p></details>
+<details><summary>¿Se puede jugar sin internet?</summary><p>Sí, en Windows y Android. La versión de navegador necesita internet para cargar.</p></details>
+<details><summary>¿Hay que instalar algo?</summary><p>No. Puedes jugar en el navegador de tu computadora. También hay descargas para Windows y Android.</p></details>
 <details><summary>¿De verdad es gratis?</summary><p>Sí. Todo el juego es gratis y no tiene compras ni anuncios.</p></details>
 <details><summary>¿Puedo pasar mi partida a otro aparato?</summary><p>Todavía no. La partida se queda donde empezaste. En el navegador se borra si borras los datos del sitio o juegas en una ventana privada.</p></details>
 <details><summary>¿Funciona en iPhone?</summary><p>No hay app para iPhone. Puedes intentar con la versión de navegador, pero no está probada ahí.</p></details>
@@ -140,5 +163,12 @@ footer{padding:30px 0 50px;color:var(--suave);font-size:16px}
 </div></section>
 </main>
 <footer><div class="ancho">© 2026 Eduardo Muñoz. Hecho en México con Godot Engine y ayuda de inteligencia artificial. <a href="privacidad.html">Privacidad</a></div></footer>
+<script>
+// Descargas reales según GitHub. Solo se muestra a partir de 100.
+fetch("https://api.github.com/repos/eduardomunoz/laberintos/releases?per_page=100").then(r=>r.ok?r.json():[]).then(v=>{
+let n=0;for(const x of v)for(const a of x.assets)if(/\.(apk|zip)$/.test(a.name))n+=a.download_count;
+if(n>=100){const c=document.getElementById("contador");c.textContent=n.toLocaleString("es-MX")+" descargas para Windows y Android hasta hoy.";c.hidden=false}
+}).catch(()=>{});
+</script>
 </body>
 </html>
