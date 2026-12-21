@@ -10,7 +10,7 @@
 |---|---|
 | [Descargar ZIP](https://github.com/eduardomunoz/laberintos/releases/latest/download/LaberintosArcanos-Windows.zip) | [Descargar APK](https://github.com/eduardomunoz/laberintos/releases/latest/download/LaberintosArcanos-Android.apk) |
 
-Sin anuncios, sin compras, sin registro y sin recopilar datos. [Política de privacidad](https://eduardomunoz.github.io/laberintos/privacidad.html).
+Sin anuncios, sin compras, sin registro y sin recopilar datos personales. [Política de privacidad](https://eduardomunoz.github.io/laberintos/privacidad.html).
 
 | | |
 |---|---|

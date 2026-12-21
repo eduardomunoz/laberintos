@@ -213,10 +213,12 @@ const engine = new Engine(GODOT_CONFIG);
 			},
 		}).then(() => {
 			setStatusMode('hidden');
+			window.goatcounter?.count?.({path: 'juego-web-abierto', title: 'Juego web abierto', event: true});
 		}, displayFailureNotice);
 	}
 }());
 		</script>
+		<script data-goatcounter="https://edmu.goatcounter.com/count" async src="../contador.js"></script>
 	</body>
 </html>
 
