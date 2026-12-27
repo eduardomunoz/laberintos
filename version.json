@@ -1,18 +1,14 @@
 {
- "windows": "0.17",
- "android": "0.17",
- "play": "0.16",
+ "windows": "0.18",
+ "android": "0.18",
+ "play": "0.17",
  "pruebas": true,
  "novedades": {
   "es": [
-   "Premios exclusivos para quienes prueban el juego en Google Play",
-   "Buzón para mandar comentarios y errores",
-   "Aviso cuando sale una versión nueva"
+   "Ahora también en inglés: elige el idioma en Ajustes"
   ],
   "en": [
-   "Exclusive rewards for Google Play testers",
-   "A mailbox for comments and bug reports",
-   "A notice when a new version comes out"
+   "Now in English: choose your language in Settings"
   ]
  }
 }

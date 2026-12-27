@@ -2,7 +2,7 @@
 
 > Juego gratis en español e inglés para practicar matemáticas: 20 laberintos, cuatro mundos y cuatro jefes que se vencen resolviendo operaciones. Para navegador, Windows y Android. Sin anuncios, compras ni registro.
 
-- Autor: Eduardo Muñoz (México). Versión actual: 0.17. Precio: gratis.
+- Autor: Eduardo Muñoz (México). Versión actual: 0.18. Precio: gratis.
 - Dificultades: Fácil (sumas y restas hasta 20), Medio (hasta 100, tablas del 2 al 10, divisiones), Difícil (hasta 1000, tablas hasta el 12, cuadrados), Experto (negativos, potencias, raíces, ecuaciones de un paso), Legendario (jerarquía de operaciones, raíces cúbicas, ecuaciones de dos pasos).
 - En Google Play está en prueba cerrada; todavía no es pública.
 

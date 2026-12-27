@@ -2,7 +2,9 @@
 
 # Laberintos Arcanos
 
-**Un juego gratis en español donde las matemáticas son tu magia.** Explora laberintos, abre cofres y vence jefes resolviendo sumas, restas, tablas, divisiones y más. Con cinco dificultades, de Fácil a Legendario.
+**Un juego gratis, en español e inglés, donde las matemáticas son tu magia.** Explora laberintos, abre cofres y vence jefes resolviendo sumas, restas, tablas, divisiones y más. Con cinco dificultades, de Fácil a Legendario.
+
+[English page](https://eduardomunoz.github.io/laberintos/en/)
 
 ### [▶ Jugar ahora en el navegador](https://eduardomunoz.github.io/laberintos/jugar/)
 
@@ -10,7 +12,7 @@
 |---|---|
 | [Descargar ZIP](https://github.com/eduardomunoz/laberintos/releases/latest/download/LaberintosArcanos-Windows.zip) | [Descargar APK](https://github.com/eduardomunoz/laberintos/releases/latest/download/LaberintosArcanos-Android.apk) |
 
-Sin anuncios, sin compras, sin registro y sin recopilar datos personales. [Política de privacidad](https://eduardomunoz.github.io/laberintos/privacidad.html).
+Sin anuncios, sin compras, sin registro. Los datos de uso son anónimos y opcionales. [Política de privacidad](https://eduardomunoz.github.io/laberintos/privacidad.html).
 
 | | |
 |---|---|
