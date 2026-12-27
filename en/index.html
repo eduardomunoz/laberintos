@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laberintos Arcanos: free math maze game for PC and Android</title>
+<meta name="description" content="Free math adventure game for browser, Windows and Android. Explore 20 mazes and beat bosses with times tables, division and equations. No ads, no sign-up.">
+<link rel="canonical" href="https://eduardomunoz.github.io/laberintos/en/">
+<link rel="alternate" hreflang="es" href="https://eduardomunoz.github.io/laberintos/">
+<link rel="alternate" hreflang="en" href="https://eduardomunoz.github.io/laberintos/en/">
+<link rel="alternate" hreflang="x-default" href="https://eduardomunoz.github.io/laberintos/en/">
+<link rel="icon" href="../img/icono.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="es_MX">
+<meta property="og:title" content="Laberintos Arcanos: math is your magic">
+<meta property="og:description" content="A free game of mazes, bosses and math. No ads or purchases. Play in your browser.">
+<meta property="og:url" content="https://eduardomunoz.github.io/laberintos/en/">
+<meta property="og:image" content="https://eduardomunoz.github.io/laberintos/img/compartir.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="A wizard facing a red dragon in Laberintos Arcanos">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": ["VideoGame", "SoftwareApplication"], "@id": "https://eduardomunoz.github.io/laberintos/#juego", "name": "Laberintos Arcanos", "url": "https://eduardomunoz.github.io/laberintos/en/", "description": "Free math adventure game: explore mazes and beat bosses by solving math challenges. In English and Spanish.", "image": "https://eduardomunoz.github.io/laberintos/img/compartir.jpg", "screenshot": ["https://eduardomunoz.github.io/laberintos/img/en/laberinto.jpg", "https://eduardomunoz.github.io/laberintos/img/en/furia.jpg", "https://eduardomunoz.github.io/laberintos/img/en/mago.jpg", "https://eduardomunoz.github.io/laberintos/img/en/pista.jpg"], "inLanguage": ["en", "es"], "genre": ["Educational", "Adventure"], "gamePlatform": ["Web browser", "Windows", "Android"], "applicationCategory": "GameApplication", "operatingSystem": "Windows, Android, Web", "softwareVersion": "0.18", "playMode": "SinglePlayer", "isAccessibleForFree": true, "downloadUrl": "https://github.com/eduardomunoz/laberintos/releases/latest", "sameAs": ["https://edmu98.itch.io/laberintos-arcanos", "https://github.com/eduardomunoz/laberintos"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Eduardo Muñoz"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What math does it cover?", "acceptedAnswer": {"@type": "Answer", "text": "Addition, subtraction, times tables, division, negative numbers, powers, roots, order of operations and equations. It depends on the difficulty you choose."}}, {"@type": "Question", "name": "Can I play offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, on Windows and Android. The browser version needs internet to load."}}, {"@type": "Question", "name": "Do I have to install anything?", "acceptedAnswer": {"@type": "Answer", "text": "No. You can play in your computer's browser. There are also downloads for Windows and Android."}}, {"@type": "Question", "name": "Is it really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The whole game is free, with no purchases and no ads."}}, {"@type": "Question", "name": "How do I change the language?", "acceptedAnswer": {"@type": "Answer", "text": "The game follows your device's language. You can switch between English and Spanish anytime in Settings, under “Language / Idioma”."}}, {"@type": "Question", "name": "Can I move my progress to another device?", "acceptedAnswer": {"@type": "Answer", "text": "Not your saved game: it stays where you started, and in the browser it's erased if you clear the site's data or play in a private window. Your rank and Founder rewards can move, using your player code, found in Settings."}}, {"@type": "Question", "name": "Does it work on iPhone?", "acceptedAnswer": {"@type": "Answer", "text": "There's no iPhone app. You can try the browser version, but it hasn't been tested there."}}, {"@type": "Question", "name": "I found a bug. Where do I report it?", "acceptedAnswer": {"@type": "Answer", "text": "From inside the game, with the Feedback button. If we confirm your bug, you win the Golden Beetle. Don't write personal information."}}]}]}
+</script>
+<style>
+:root{--noche:#1b1437;--tarjeta:#2b2158;--borde:#6d58c9;--oro:#ffd666;--suave:#c9c3f2;--bien:#2c9d54;--naranja:#ee9414}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--noche);color:#f3f1ff;font:18px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+a{color:var(--oro)}
+:focus-visible{outline:3px solid var(--oro);outline-offset:3px}
+.ancho{max-width:1120px;margin:0 auto;padding:0 20px}
+.portada{position:relative;background:url(../img/portada.jpg) center 35%/cover;text-align:center}
+.portada::before{content:"";position:absolute;inset:0;background:linear-gradient(#1b1437cc,#1b143780 55%,#1b1437)}
+.portada .ancho{position:relative;padding-top:90px;padding-bottom:90px}
+h1{margin:0}
+h1 img{width:min(760px,92%);height:auto}
+.lema{font-size:clamp(22px,3.4vw,34px);line-height:1.25;font-weight:700;margin:20px auto 10px;max-width:22em;text-wrap:balance}
+.portada p{max-width:36em;margin:0 auto;text-shadow:0 2px 6px #120c28}
+.portada .lema{margin:26px auto 12px;max-width:22em}
+.botones{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;margin:34px 0 18px}
+.boton{display:inline-block;padding:15px 26px;border-radius:14px;background:#6b4fe0;color:#fff;text-decoration:none;font-weight:700;box-shadow:0 5px 0 #452fa3}
+.boton:hover{filter:brightness(1.1)}
+.boton:active{transform:translateY(3px);box-shadow:0 2px 0 #452fa3}
+.boton.jugar{background:#d97f08;box-shadow:0 5px 0 #8f5203;font-size:24px;padding:17px 38px}
+.nota{font-size:16px;color:var(--suave)}
+section{padding:46px 0}
+.que{padding-bottom:0}
+.que p{max-width:44em;margin:0 0 12px}
+h2{font-size:clamp(26px,3.4vw,34px);line-height:1.2;color:var(--oro);margin:0 0 14px;text-wrap:balance}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+.dos+.dos{margin-top:48px}
+.dos.gira>:first-child{order:2}
+.dos h3{font-size:24px;margin:0 0 8px}
+.dos p{margin:0}
+img{max-width:100%}
+.foto{display:block;width:100%;height:auto;border-radius:14px;border:2px solid var(--borde)}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:12px 10px;border-bottom:1px solid #4a3d8c;vertical-align:top}
+th{white-space:nowrap}
+.papas{background:var(--tarjeta)}
+.papas ul{columns:2;column-gap:40px;padding-left:22px;margin:0}
+.papas li{margin-bottom:10px;break-inside:avoid}
+#testers li{margin-bottom:18px}
+#testers .boton{margin-top:8px}
+.descargas{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.descargas>div{background:var(--tarjeta);border:2px solid var(--borde);border-radius:14px;padding:22px;display:flex;flex-direction:column}
+.descargas h3{margin:0 0 6px;font-size:22px}
+.descargas p{margin:0 0 20px;flex:1}
+.descargas .boton{text-align:center}
+details{border-bottom:1px solid #4a3d8c;padding:14px 0}
+summary{cursor:pointer;font-weight:700}
+details p{margin:8px 0 0}
+footer{padding:30px 0 50px;color:var(--suave);font-size:16px}
+.portada .idioma{position:absolute;top:16px;right:20px;margin:0;font-size:16px}
+@media(max-width:760px){.dos,.descargas{grid-template-columns:1fr}.dos.gira>:first-child{order:0}.papas ul{columns:1}th{white-space:normal}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="portada"><div class="ancho">
+<p class="idioma"><a href="../" hreflang="es" lang="es">Español</a></p>
+<h1><img src="../img/titulo.png" alt="Laberintos Arcanos"></h1>
+<p class="lema">In these mazes, math is your magic</p>
+<p>Laberintos Arcanos (“Arcane Mazes”) is a free game with five difficulties, from Easy to Legendary. Every door, chest and monster is beaten by solving a challenge.</p>
+<div class="botones"><a class="boton jugar" href="../jugar/">Play now</a><a class="boton" href="#download">Download</a><a class="boton" href="#testers">Test it on Google Play</a></div>
+<p class="nota">No ads, no purchases, no sign-up.</p>
+</div></header>
+
+<main>
+<section class="que"><div class="ancho">
+<h2>What is Laberintos Arcanos?</h2>
+<p>Laberintos Arcanos is a free math adventure game in English and Spanish. You explore 20 mazes across four worlds, opening doors and chests and winning fights by solving math: from sums up to 20 to two-step equations. Play it in your browser, on Windows or on Android.</p>
+<p id="contador" class="nota" hidden></p>
+</div></section>
+
+<section><div class="ancho">
+<div class="dos"><img class="foto" src="../img/en/laberinto.jpg" width="1600" height="900" alt="The wizard facing a goblin in the castle maze"><div><h3>Explore 20 mazes</h3><p>Find keys, open doors and collect coins in four worlds: forest, castle, sky and underworld.</p></div></div>
+<div class="dos gira"><img class="foto" src="../img/en/furia.jpg" width="1600" height="900" loading="lazy" alt="Boss fight against the enraged Red Dragon, with a math challenge"><div><h3>Beat four bosses</h3><p>Every correct answer is an attack. Get several in a row to earn a shield, and watch out when the boss gets enraged.</p></div></div>
+<div class="dos"><img class="foto" src="../img/en/mago.jpg" width="1600" height="900" loading="lazy" alt="Screen for dressing up the wizard and choosing a pet"><div><h3>Create your wizard or sorceress</h3><p>Earn hats, capes, wings and pets that follow you. Everything is earned by playing, never with money.</p></div></div>
+<div class="dos gira"><img class="foto" src="../img/en/pista.jpg" width="1600" height="900" loading="lazy" alt="Times table practice with a drawing of rows of dots"><div><h3>Practice with the Wise Owl</h3><p>The school explains each topic with drawings, gives hints and reviews exactly the operations you find hardest.</p></div></div>
+</div></section>
+
+<section class="papas"><div class="ancho">
+<h2>Play with peace of mind</h2>
+<ul>
+<li>No ads, purchases, chat or social media links.</li>
+<li>It never asks for a real name, email or sign-up.</li>
+<li>Your progress is stored only on the device you play on.</li>
+<li>Several profiles on the same device.</li>
+<li>Stats for each operation, so you know what to practice.</li>
+<li>Works offline on Windows and Android.</li>
+</ul>
+</div></section>
+
+<section><div class="ancho">
+<h2>Choose your difficulty</h2>
+<table>
+<tr><th scope="row">Easy</th><td>Addition and subtraction up to 20</td></tr>
+<tr><th scope="row">Medium</th><td>Addition and subtraction up to 100, times tables 2 to 10 and exact division</td></tr>
+<tr><th scope="row">Hard</th><td>Addition and subtraction up to 1000, times tables up to 12, 2-digit multiplication, division and squares</td></tr>
+<tr><th scope="row">Expert</th><td>Negative numbers, powers, square roots and one-step equations</td></tr>
+<tr><th scope="row">Legendary</th><td>Everything in Expert plus order of operations, cube roots and two-step equations</td></tr>
+</table>
+</div></section>
+
+<section id="download"><div class="ancho">
+<h2>Choose where to play</h2>
+<div class="descargas">
+<div><h3>Browser</h3><p>Nothing to install. The first visit downloads about 25 MB. It runs best on a computer with Chrome, Edge or Firefox.</p><a class="boton" href="../jugar/">Play</a></div>
+<div><h3>Windows</h3><p>Unzip the file and open the game. Windows may show a warning because the program doesn't have a publisher certificate yet.</p><a class="boton" href="https://github.com/eduardomunoz/laberintos/releases/latest/download/LaberintosArcanos-Windows.zip" data-goatcounter-click="descarga-windows" data-goatcounter-title="descarga-windows">Download ZIP</a></div>
+<div><h3>Android</h3><p>For 64-bit phones and tablets with Android 7 or newer. Your phone will ask for permission to install it.</p><a class="boton" href="https://github.com/eduardomunoz/laberintos/releases/latest/download/LaberintosArcanos-Android.apk" data-goatcounter-click="descarga-android" data-goatcounter-title="descarga-android">Download APK</a></div>
+</div>
+<p class="nota">It's also on <a href="https://edmu98.itch.io/laberintos-arcanos" data-goatcounter-click="ir-a-itch" data-goatcounter-title="ir-a-itch">itch.io</a>, to play there or download.</p>
+</div></section>
+
+<section class="papas" id="testers"><div class="ancho">
+<h2>Try it first on Google Play</h2>
+<p>The Google Play test is open. We're looking for adults with an Android phone who can keep the game installed for 14 days in a row and tell us what to improve. It's free, and playing a little whenever you can is enough.</p>
+<ol>
+<li>Join the testers group with your phone's Google account.<br><a class="boton" href="https://groups.google.com/g/laberintos-arcanos-testers" data-goatcounter-click="testers-1-grupo" data-goatcounter-title="testers-1-grupo">1. Join the group</a></li>
+<li>Accept the test invitation with that same account.<br><a class="boton" href="https://play.google.com/apps/testing/com.edmu.laberintosarcanos" data-goatcounter-click="testers-2-aceptar" data-goatcounter-title="testers-2-aceptar">2. Accept the test</a></li>
+<li>Install it from Google Play and keep it installed for 14 days.<br><a class="boton" href="https://play.google.com/store/apps/details?id=com.edmu.laberintosarcanos" data-goatcounter-click="testers-3-instalar" data-goatcounter-title="testers-3-instalar">3. Install from Google Play</a></li>
+</ol>
+<h3>Founder rewards</h3>
+<p>Items for your wizard that aren't sold and will never come back. A day counts when you solve 5 challenges in the Google Play version. If you miss a day, you keep the ones you have.</p>
+<ul>
+<li><b>Day 1:</b> Constellation Book, with a ring of stars.</li>
+<li><b>Day 3:</b> Stardust Boots, which leave glowing footprints.</li>
+<li><b>Day 7:</b> Aurora Cape, which changes color.</li>
+<li><b>Day 14:</b> Arcane Phoenix and the Founder title.</li>
+</ul>
+<p class="nota">We never ask for reviews or ratings in return.</p>
+<p>Found something odd or have an idea? Tell us from inside the game, with the “Feedback” button.</p>
+<p class="nota">The test is for adults only. If you already installed the APK from this page, Google Play updates it without losing your progress. You can leave the group anytime.</p>
+</div></section>
+
+<section><div class="ancho">
+<h2>Frequently asked questions</h2>
+<details><summary>What math does it cover?</summary><p>Addition, subtraction, times tables, division, negative numbers, powers, roots, order of operations and equations. It depends on the difficulty you choose.</p></details>
+<details><summary>Can I play offline?</summary><p>Yes, on Windows and Android. The browser version needs internet to load.</p></details>
+<details><summary>Do I have to install anything?</summary><p>No. You can play in your computer's browser. There are also downloads for Windows and Android.</p></details>
+<details><summary>Is it really free?</summary><p>Yes. The whole game is free, with no purchases and no ads.</p></details>
+<details><summary>How do I change the language?</summary><p>The game follows your device's language. You can switch between English and Spanish anytime in Settings, under “Language / Idioma”.</p></details>
+<details><summary>Can I move my progress to another device?</summary><p>Not your saved game: it stays where you started, and in the browser it's erased if you clear the site's data or play in a private window. Your rank and Founder rewards can move, using your player code, found in Settings.</p></details>
+<details><summary>Does it work on iPhone?</summary><p>There's no iPhone app. You can try the browser version, but it hasn't been tested there.</p></details>
+<details><summary>I found a bug. Where do I report it?</summary><p>From inside the game, with the “Feedback” button. If we confirm your bug, you win the Golden Beetle. Don't write personal information. The public <a href="https://github.com/eduardomunoz/laberintos/issues">issues page</a> is also open.</p></details>
+</div></section>
+</main>
+<footer><div class="ancho">© 2026 Eduardo Muñoz. Made in Mexico with Godot Engine and help from artificial intelligence. <a href="privacy.html">Privacy</a></div></footer>
+<script>
+// Descargas reales según GitHub. Solo se muestra a partir de 100.
+fetch("https://api.github.com/repos/eduardomunoz/laberintos/releases?per_page=100").then(r=>r.ok?r.json():[]).then(v=>{
+let n=0;for(const x of v)for(const a of x.assets)if(/\.(apk|zip)$/.test(a.name))n+=a.download_count;
+if(n>=100){const c=document.getElementById("contador");c.textContent=n.toLocaleString("en-US")+" downloads for Windows and Android so far.";c.hidden=false}
+}).catch(()=>{});
+</script>
+<script data-goatcounter="https://edmu.goatcounter.com/count" async src="../contador.js"></script>
+</body>
+</html>

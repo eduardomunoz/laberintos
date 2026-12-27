@@ -1,6 +1,6 @@
 # Laberintos Arcanos
 
-> Juego gratis en español para practicar matemáticas: 20 laberintos, cuatro mundos y cuatro jefes que se vencen resolviendo operaciones. Para navegador, Windows y Android. Sin anuncios, compras ni registro.
+> Juego gratis en español e inglés para practicar matemáticas: 20 laberintos, cuatro mundos y cuatro jefes que se vencen resolviendo operaciones. Para navegador, Windows y Android. Sin anuncios, compras ni registro.
 
 - Autor: Eduardo Muñoz (México). Versión actual: 0.17. Precio: gratis.
 - Dificultades: Fácil (sumas y restas hasta 20), Medio (hasta 100, tablas del 2 al 10, divisiones), Difícil (hasta 1000, tablas hasta el 12, cuadrados), Experto (negativos, potencias, raíces, ecuaciones de un paso), Legendario (jerarquía de operaciones, raíces cúbicas, ecuaciones de dos pasos).
@@ -9,6 +9,7 @@
 ## Enlaces
 
 - [Página oficial](https://eduardomunoz.github.io/laberintos/): descripción, descargas y preguntas frecuentes
+- [English page](https://eduardomunoz.github.io/laberintos/en/): free math maze game, description, downloads and FAQ
 - [Jugar en el navegador](https://eduardomunoz.github.io/laberintos/jugar/)
 - [Descargas para Windows y Android](https://github.com/eduardomunoz/laberintos/releases/latest)
 - [itch.io](https://edmu98.itch.io/laberintos-arcanos)
